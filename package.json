@@ -1,0 +1,36 @@
+{
+  "name": "nodejsblended1",
+  "version": "1.0.0",
+  "description": "",
+    "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "generate": "node src/scripts/generateProducts.js",
+    "get-products-by-min-price":"node src/scripts/getProductsByMinPrice.js",
+    "get-total-price": "node src/scripts/getTotalPrice.js",
+    "get-unique-categories":"node src/scripts/getUniqueCategories.js",
+    "modify-products":"node src/scripts/modifyProducts.js",
+    "group-products":"node src/scripts/groupProductsByCategories.js",
+    "create-products-files":"node src/scripts/createProductsFiles.js"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArturMykhalyk/nodejsblended1.git"
+  },
+  "keywords": [],
+  "author": "Artur Mykhalyk <artuhan2015@gmail.com>",
+  "license": "ISC",
+
+  "bugs": {
+    "url": "https://github.com/ArturMykhalyk/nodejsblended1/issues"
+  },
+  "homepage": "https://github.com/ArturMykhalyk/nodejsblended1#readme",
+  "devDependencies": {
+    "@eslint/js": "^9.34.0",
+    "@faker-js/faker": "^10.0.0",
+    "eslint": "^9.34.0",
+    "globals": "^16.3.0"
+  }
+}
